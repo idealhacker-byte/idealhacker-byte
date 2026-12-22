@@ -25,8 +25,8 @@
 <h2 align="center">🤖 AI / ML Featured Project</h2>
 
 <p align="center">
-  <a href="https://github.com/idealhacker-byte/IRIS-FLOWER-CLASSIFICATION">
-    <strong>🌸 IRIS FLOWER CLASSIFICATION</strong>
+  <a href="https://github.com/idealhacker-byte/mcp-server-python">
+    <strong>MCP-SERVER-PYTHON</strong>
   </a>
 </p>
 
